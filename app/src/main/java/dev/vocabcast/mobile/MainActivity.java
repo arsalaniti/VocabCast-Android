@@ -320,8 +320,11 @@ public final class MainActivity extends Activity {
         }
         TextView hint=label("پیشنهاد مدل ممکن است با معنای جمله متفاوت باشد.",12,QUIET,false);
         add(form,hint,7);
-        Button suggestion=button("پیشنهاد ترجمه روی دستگاه",false,()->{});
+        Button suggestion=button("پیشنهاد با Google Translate",false,()->{});
         add(form,suggestion,7);
+        TextView attribution=label("Powered by Google Translate",12,QUIET,true);
+        attribution.setVisibility(View.GONE);
+        add(form,attribution,5);
         AlertDialog.Builder builder=new AlertDialog.Builder(this).setTitle("بازبینی فلش‌کارت").setView(dialogScroll)
                 .setNegativeButton("بازگشت",null).setPositiveButton(preview?"تأیید کارت":"ثبت تغییر",null);
         if(preview) builder.setNeutralButton("کنار گذاشتن",(d,w)->remove.run());
@@ -346,6 +349,7 @@ public final class MainActivity extends Activity {
                         if(trim(meaning).isEmpty())meaning.setText(value.persian());
                         if(trim(sentence).isEmpty())sentence.setText(value.translation());
                         if(trim(example).isEmpty())example.setText(value.exampleFa());
+                        attribution.setVisibility(View.VISIBLE);
                         hint.setText("پیشنهاد ماشینی آماده است. معنی را با جمله بررسی کن.");
                         suggestion.setEnabled(true);
                     });
@@ -468,9 +472,9 @@ public final class MainActivity extends Activity {
                 "برای تبدیل دوبارهٔ صدا باید مدل را دوباره دانلود کنی.","حذف",()->{
                     MediaTranscriber.model(this).delete();showSettings();
                 })),4);
-        add(models,label("مدل ترجمهٔ فارسی ML Kit اختیاری است. حجم هر مدل زبان حدود ۳۰ مگابایت است. ترجمه پس از دانلود روی دستگاه انجام می‌شود.",14,QUIET,false),6);
+        add(models,label("مدل اختیاری Google Translate با ML Kit روی دستگاه اجرا می‌شود. هر مدل زبان حدود ۳۰ مگابایت است. سرویس ممکن است آمار کارایی و استفاده از SDK را برای گوگل بفرستد.",14,QUIET,false),6);
         add(models,button("آماده‌سازی مدل ترجمه",false,()->dialog("مدل ترجمهٔ فارسی",
-                "دانلود از طریق ML Kit انجام می‌شود و ممکن است به خدمات گوگل روی گوشی نیاز داشته باشد.","دانلود",()->
+                "حدود ۱۰۰ مگابایت فضای خالی در نظر بگیر. مدل‌ها از راه ML Kit گرفته می‌شوند و ممکن است به خدمات گوگل روی گوشی نیاز باشد.","دانلود",()->
                         work("دانلود مدل ترجمه",()->{PersianTranslator.download();return true;},
                                 value->{showSettings();toast("مدل ترجمه آماده است.");}))),4);
         add(content,button("خروجی کارت‌ها برای Anki / TSV",true,()->{
@@ -481,8 +485,8 @@ public final class MainActivity extends Activity {
         add(content,button("دربارهٔ نسخه و منابع",false,()->new AlertDialog.Builder(this)
                 .setTitle("VocabCast · 0.1.0-beta.1").setMessage(
                     "نسخهٔ آزمایشی اندروید\n\nگفتار: Whisper.cpp tiny.en\nمرور: Java-FSRS 1.0.0\n"
-                    +"سطح واژه: CEFR-J 1.5 / Octanove Labs 1.0 (تقریبی)\nترجمهٔ اختیاری: Google ML Kit\n\n"
-                    +"ذخیرهٔ کارت، تاریخچه و فایل خروجی محلی است. TSV فقط محتوای کارت را صادر می‌کند.")
+                    +"سطح واژه: CEFR-J 1.5 / Octanove Labs 1.0 (تقریبی)\nپیشنهاد ترجمه: Google Translate با ML Kit روی دستگاه\n\n"
+                    +"پیشنهادهای Google Translate تضمین دقت، قابلیت اتکا یا تناسب برای کاربرد خاص ندارند. معنی را پیش از ذخیره بررسی کن.\n\nذخیرهٔ کارت، تاریخچه و فایل خروجی محلی است. TSV فقط محتوای کارت را صادر می‌کند.")
                 .setPositiveButton("بستن",null).show()),4);
     }
     private void export(Uri target) {
