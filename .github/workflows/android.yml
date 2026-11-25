@@ -9,39 +9,37 @@ permissions:
   contents: read
 
 jobs:
-  source-tree:
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-      - name: Import versioned source archive once
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [[ -f app/build.gradle || ! -f VocabCast-Android-Source.zip ]]; then exit 0; fi
-          unzip -o VocabCast-Android-Source.zip
-          chmod +x gradlew scripts/fetch-native.sh
-          git add .gitignore LICENSE README.md app build.gradle gradle.properties gradle gradlew gradlew.bat scripts settings.gradle
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add editable VocabCast Android source'
-          git push origin HEAD:main
   build:
-    needs: source-tree
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
-          ref: main
           persist-credentials: false
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
       - name: Set up Android toolchain
         shell: bash
         run: |
-          sdkmanager 'platforms;android-35' 'build-tools;35.0.0' 'ndk;27.2.12479018' 'cmake;3.22.1'
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          sdkmanager="$sdk/cmdline-tools/latest/bin/sdkmanager"
+          if [[ ! -x "$sdkmanager" ]]; then
+            sdkmanager="$(find "$sdk/cmdline-tools" -path '*/bin/sdkmanager' -print -quit 2>/dev/null || true)"
+          fi
+          if [[ ! -x "$sdkmanager" ]]; then
+            sdk="$RUNNER_TEMP/android-sdk"
+            mkdir -p "$sdk/cmdline-tools"
+            curl -fL --retry 2 https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o "$RUNNER_TEMP/android-tools.zip"
+            unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$sdk/cmdline-tools"
+            mv "$sdk/cmdline-tools/cmdline-tools" "$sdk/cmdline-tools/latest"
+            sdkmanager="$sdk/cmdline-tools/latest/bin/sdkmanager"
+          fi
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$sdk" >> "$GITHUB_ENV"
+          yes | "$sdkmanager" --sdk_root="$sdk" --licenses >/dev/null || true
+          "$sdkmanager" --sdk_root="$sdk" 'platforms;android-35' 'build-tools;34.0.0' 'build-tools;35.0.0' 'ndk;27.2.12479018' 'cmake;3.22.1'
           bash scripts/fetch-native.sh
       - name: Test and build
         run: bash ./gradlew --no-daemon :app:testDebugUnitTest :app:assembleDebug
