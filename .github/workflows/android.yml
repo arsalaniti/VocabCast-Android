@@ -1,0 +1,54 @@
+name: Android build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-tree:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import versioned source archive once
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -f app/build.gradle || ! -f VocabCast-Android-Source.zip ]]; then exit 0; fi
+          unzip -o VocabCast-Android-Source.zip
+          chmod +x gradlew scripts/fetch-native.sh
+          git add .gitignore LICENSE README.md app build.gradle gradle.properties gradle gradlew gradlew.bat scripts settings.gradle
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add editable VocabCast Android source'
+          git push origin HEAD:main
+  build:
+    needs: source-tree
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Set up Android toolchain
+        shell: bash
+        run: |
+          sdkmanager 'platforms;android-35' 'build-tools;35.0.0' 'ndk;27.2.12479018' 'cmake;3.22.1'
+          bash scripts/fetch-native.sh
+      - name: Test and build
+        run: bash ./gradlew --no-daemon :app:testDebugUnitTest :app:assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VocabCast-Android-development
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: error
