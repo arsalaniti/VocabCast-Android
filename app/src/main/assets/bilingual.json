@@ -1,0 +1,349 @@
+{
+  "significant": {
+    "definition": "important enough to notice",
+    "persian": "مهم؛ قابل‌توجه",
+    "pos": "adjective",
+    "example": "The change was significant.",
+    "example_fa": "این تغییر قابل‌توجه بود.",
+    "ambiguous": false,
+    "exclude_context": [
+      "statistically",
+      "statistical",
+      "p-value",
+      "correlated"
+    ]
+  },
+  "evidence": {
+    "definition": "facts or information that help show whether something is true",
+    "persian": "شواهد؛ اطلاعاتی که به تشخیص درستی یک موضوع کمک می‌کنند",
+    "pos": "noun",
+    "example": "We need more evidence.",
+    "example_fa": "به شواهد بیشتری نیاز داریم.",
+    "ambiguous": false
+  },
+  "constraint": {
+    "definition": "something that limits what you can do",
+    "persian": "محدودیت",
+    "pos": "noun",
+    "example": "Time is our main constraint.",
+    "example_fa": "زمان محدودیت اصلی ماست.",
+    "ambiguous": false
+  },
+  "improve": {
+    "definition": "to make something better, or become better",
+    "persian": "بهتر کردن؛ بهتر شدن",
+    "pos": "verb",
+    "example": "Practice can improve your skills.",
+    "example_fa": "تمرین می‌تواند مهارت‌هایت را بهتر کند.",
+    "ambiguous": false
+  },
+  "comprehension": {
+    "definition": "the ability to understand something",
+    "persian": "درک؛ توانایی فهمیدن",
+    "pos": "noun",
+    "example": "Reading improves comprehension.",
+    "example_fa": "مطالعه درک مطلب را بهتر می‌کند.",
+    "ambiguous": false
+  },
+  "vocabulary": {
+    "definition": "the words a person knows or uses",
+    "persian": "دایرهٔ واژگان",
+    "pos": "noun",
+    "example": "My vocabulary is growing.",
+    "example_fa": "دایرهٔ واژگانم در حال گسترش است.",
+    "ambiguous": false
+  },
+  "learning": {
+    "definition": "the process of gaining knowledge or a skill",
+    "persian": "یادگیری",
+    "pos": "noun",
+    "example": "Learning takes time.",
+    "example_fa": "یادگیری زمان می‌برد.",
+    "ambiguous": false
+  },
+  "knowledge": {
+    "definition": "information and understanding gained through learning or experience",
+    "persian": "دانش؛ آگاهی",
+    "pos": "noun",
+    "example": "She shared her knowledge.",
+    "example_fa": "او دانشش را با دیگران به اشتراک گذاشت.",
+    "ambiguous": false
+  },
+  "reliable": {
+    "definition": "able to be trusted or depended on",
+    "persian": "قابل‌اعتماد",
+    "pos": "adjective",
+    "example": "We need reliable information.",
+    "example_fa": "به اطلاعات قابل‌اعتماد نیاز داریم.",
+    "ambiguous": false
+  },
+  "accurate": {
+    "definition": "correct and without mistakes",
+    "persian": "دقیق؛ درست",
+    "pos": "adjective",
+    "example": "The report is accurate.",
+    "example_fa": "این گزارش دقیق است.",
+    "ambiguous": false
+  },
+  "opportunity": {
+    "definition": "a chance to do something",
+    "persian": "فرصت",
+    "pos": "noun",
+    "example": "This is a good opportunity to learn.",
+    "example_fa": "این فرصت خوبی برای یادگیری است.",
+    "ambiguous": false
+  },
+  "challenge": {
+    "definition": "a difficult task that tests your ability",
+    "persian": "چالش؛ کاری دشوار که توانایی را می‌آزماید",
+    "pos": "noun",
+    "example": "Learning a language is a challenge.",
+    "example_fa": "یادگیری زبان یک چالش است.",
+    "ambiguous": true,
+    "sense_ids": [
+      "challenge.n.01"
+    ]
+  },
+  "consequence": {
+    "definition": "a result of an action or event",
+    "persian": "پیامد؛ نتیجه",
+    "pos": "noun",
+    "example": "Every decision has a consequence.",
+    "example_fa": "هر تصمیمی پیامدی دارد.",
+    "ambiguous": false
+  },
+  "consistent": {
+    "definition": "happening or behaving in a similar way over time",
+    "persian": "باثبات؛ پیوسته",
+    "pos": "adjective",
+    "example": "Consistent practice helps.",
+    "example_fa": "تمرین پیوسته کمک می‌کند.",
+    "ambiguous": false
+  },
+  "fundamental": {
+    "definition": "forming the basic or most important part of something",
+    "persian": "بنیادی؛ اساسی",
+    "pos": "adjective",
+    "example": "Trust is fundamental to teamwork.",
+    "example_fa": "اعتماد برای کار گروهی بنیادی است.",
+    "ambiguous": false
+  },
+  "resilient": {
+    "definition": "able to recover after difficulty",
+    "persian": "تاب‌آور؛ قادر به بازیابی پس از سختی",
+    "pos": "adjective",
+    "example": "The team remained resilient.",
+    "example_fa": "تیم همچنان تاب‌آور ماند.",
+    "ambiguous": false
+  },
+  "accounting": {
+    "definition": "the work of recording and reporting financial information",
+    "persian": "حسابداری",
+    "pos": "noun",
+    "example": "She studies accounting.",
+    "example_fa": "او حسابداری می‌خواند.",
+    "ambiguous": false
+  },
+  "revenue": {
+    "definition": "money a business receives from its activities before costs are subtracted",
+    "persian": "درآمد کسب‌وکار پیش از کسر هزینه‌ها",
+    "pos": "noun",
+    "example": "Revenue increased this year.",
+    "example_fa": "درآمد امسال افزایش یافت.",
+    "ambiguous": false
+  },
+  "liability": {
+    "definition": "a financial obligation or an amount owed",
+    "persian": "بدهی؛ تعهد مالی",
+    "pos": "noun",
+    "example": "The loan is a liability.",
+    "example_fa": "این وام یک بدهی است.",
+    "ambiguous": true,
+    "exclude_context": [
+      "team",
+      "person",
+      "employee",
+      "player"
+    ],
+    "sense_ids": [
+      "indebtedness.n.01"
+    ]
+  },
+  "asset": {
+    "definition": "something valuable owned by a person or business",
+    "persian": "دارایی؛ چیزی ارزشمند که فرد یا شرکت مالک آن است",
+    "pos": "noun",
+    "example": "The building is a valuable asset.",
+    "example_fa": "این ساختمان دارایی ارزشمندی است.",
+    "ambiguous": true,
+    "exclude_context": [
+      "team",
+      "person",
+      "employee",
+      "player"
+    ],
+    "require_context": [
+      "business",
+      "building",
+      "company",
+      "financial",
+      "property",
+      "owned",
+      "balance"
+    ]
+  },
+  "psychology": {
+    "definition": "the scientific study of the mind and behaviour",
+    "persian": "روان‌شناسی",
+    "pos": "noun",
+    "example": "She teaches psychology.",
+    "example_fa": "او روان‌شناسی تدریس می‌کند.",
+    "ambiguous": false
+  },
+  "memory": {
+    "definition": "the ability to remember information and past experiences",
+    "persian": "حافظه",
+    "pos": "noun",
+    "example": "Sleep helps memory.",
+    "example_fa": "خواب به حافظه کمک می‌کند.",
+    "ambiguous": true,
+    "exclude_context": [
+      "computer",
+      "disk",
+      "byte",
+      "ram",
+      "storage",
+      "flash",
+      "card"
+    ],
+    "sense_ids": [
+      "memory.n.02",
+      "memory.n.03"
+    ]
+  },
+  "neuroplasticity": {
+    "definition": "the ability of the nervous system to change through experience",
+    "persian": "انعطاف‌پذیری عصبی؛ توانایی دستگاه عصبی برای تغییر با تجربه",
+    "pos": "noun",
+    "example": "Learning involves neuroplasticity.",
+    "example_fa": "یادگیری با انعطاف‌پذیری عصبی ارتباط دارد.",
+    "ambiguous": false
+  },
+  "give up": {
+    "definition": "to stop trying or stop doing something",
+    "persian": "دست کشیدن؛ تسلیم شدن",
+    "pos": "verb",
+    "example": "Do not give up after one mistake.",
+    "example_fa": "پس از یک اشتباه تسلیم نشو.",
+    "ambiguous": false
+  },
+  "carry out": {
+    "definition": "to do and complete a task or plan",
+    "persian": "انجام دادن؛ اجرا کردن",
+    "pos": "verb",
+    "example": "We will carry out the plan.",
+    "example_fa": "ما برنامه را اجرا خواهیم کرد.",
+    "ambiguous": false
+  },
+  "figure out": {
+    "definition": "to understand or solve something by thinking",
+    "persian": "فهمیدن؛ حل کردن با فکر",
+    "pos": "verb",
+    "example": "We can figure out the answer.",
+    "example_fa": "می‌توانیم پاسخ را پیدا کنیم.",
+    "ambiguous": false
+  },
+  "look up": {
+    "definition": "to search for information in a reference source",
+    "persian": "جست‌وجو کردن در یک منبع",
+    "pos": "verb",
+    "example": "Look up the word in a dictionary.",
+    "example_fa": "معنی واژه را در لغت‌نامه جست‌وجو کن.",
+    "ambiguous": true,
+    "require_context": [
+      "dictionary",
+      "word",
+      "reference",
+      "information",
+      "meaning",
+      "meanings",
+      "address",
+      "number"
+    ],
+    "literal_en": "to direct your eyes upwards",
+    "literal_fa": "به بالا نگاه کردن",
+    "usage_note": "در کاربرد لغت‌نامه‌ای، look up یعنی جست‌وجوی اطلاعات؛ با به بالا نگاه کردن فرق دارد."
+  },
+  "put off": {
+    "definition": "to delay doing something",
+    "persian": "به تعویق انداختن",
+    "pos": "verb",
+    "example": "Do not put off your work.",
+    "example_fa": "کارت را به تعویق نینداز.",
+    "ambiguous": false,
+    "literal_en": "put: place; off: away",
+    "literal_fa": "put: گذاشتن؛ off: دور یا جدا",
+    "usage_note": "در این کاربرد، ترکیب put off یعنی به تعویق انداختن؛ ترجمهٔ تک‌تک اجزا معنی اصطلاحی را نمی‌رساند.",
+    "exclude_context": [
+      "smell",
+      "taste",
+      "food",
+      "odour",
+      "disgust",
+      "rude"
+    ]
+  },
+  "break the ice": {
+    "definition": "to make people feel more comfortable when they first meet",
+    "persian": "یخ جمع را شکستن؛ شروع ارتباط صمیمی",
+    "pos": "expression",
+    "example": "A short game can break the ice.",
+    "example_fa": "یک بازی کوتاه می‌تواند یخ جمع را بشکند.",
+    "ambiguous": false,
+    "literal_en": "to break a layer of frozen water",
+    "literal_fa": "شکستن لایه‌ای از یخ",
+    "usage_note": "در کاربرد اجتماعی، منظور راحت‌تر کردن شروع آشنایی است؛ یخ واقعی شکسته نمی‌شود.",
+    "exclude_context": [
+      "pond",
+      "lake",
+      "frozen",
+      "hammer",
+      "iceberg"
+    ]
+  },
+  "once in a blue moon": {
+    "definition": "very rarely",
+    "persian": "به‌ندرت؛ هر از گاهی",
+    "pos": "expression",
+    "example": "He visits once in a blue moon.",
+    "example_fa": "او به‌ندرت به دیدن ما می‌آید.",
+    "ambiguous": false,
+    "literal_en": "once when the moon is blue",
+    "literal_fa": "یک بار هنگامی که ماه آبی است",
+    "usage_note": "این اصطلاح برای بیان نادر بودن است؛ دربارهٔ رنگ واقعی ماه خبر نمی‌دهد."
+  },
+  "spaced repetition": {
+    "definition": "reviewing information at intervals that become longer as memory improves",
+    "persian": "مرور فاصله‌دار",
+    "pos": "noun",
+    "example": "Spaced repetition helps us remember words.",
+    "example_fa": "مرور فاصله‌دار کمک می‌کند واژه‌ها را به خاطر بسپاریم.",
+    "ambiguous": false
+  },
+  "pay attention": {
+    "definition": "to listen to or watch something carefully",
+    "persian": "توجه کردن",
+    "pos": "verb",
+    "example": "Please pay attention to the instructions.",
+    "example_fa": "لطفاً به دستورها توجه کن.",
+    "ambiguous": false
+  },
+  "fellow": {
+    "definition": "belonging to the same group or sharing the same activity",
+    "persian": "هم‌گروه؛ همکار یا همراه در یک فعالیت مشترک",
+    "pos": "adjective",
+    "example": "She is a fellow student.",
+    "example_fa": "او هم‌دانشگاهی است.",
+    "ambiguous": false
+  }
+}

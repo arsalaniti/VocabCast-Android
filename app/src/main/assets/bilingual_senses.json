@@ -1,0 +1,861 @@
+{
+  "schema_version": 1,
+  "provenance": "Original VocabCast bilingual wording and examples, context-cue suggestions with optional Princeton WordNet 3.0 sense identifiers; no independent human linguistic certification. CEFR remains approximate and separate.",
+  "entries": {
+    "bank.finance": {
+      "item": "bank",
+      "pos": "noun",
+      "definition": "an organisation where people keep money and can borrow it",
+      "persian": "بانک؛ مؤسسه‌ای برای نگهداری پول و دریافت وام",
+      "example": "I keep my savings in a bank.",
+      "example_fa": "پس‌اندازم را در بانک نگه می‌دارم.",
+      "ambiguous": false,
+      "require_context": [
+        "money",
+        "deposit",
+        "account",
+        "loan",
+        "savings",
+        "financial"
+      ],
+      "sense_ids": [
+        "depository_financial_institution.n.01",
+        "bank.n.09"
+      ]
+    },
+    "bank.river": {
+      "item": "bank",
+      "pos": "noun",
+      "definition": "the land along the side of a river or stream",
+      "persian": "کنارهٔ رودخانه؛ ساحل رود",
+      "example": "We sat on the bank of the river.",
+      "example_fa": "کنار رودخانه نشستیم.",
+      "ambiguous": false,
+      "require_context": [
+        "river",
+        "stream",
+        "water"
+      ],
+      "sense_ids": [
+        "bank.n.01"
+      ]
+    },
+    "interest.finance": {
+      "item": "interest",
+      "pos": "noun",
+      "definition": "money paid for borrowing money or earned on savings",
+      "persian": "بهره؛ مبلغی که بابت وام پرداخت یا بابت پس‌انداز دریافت می‌شود",
+      "example": "The loan has a low rate of interest.",
+      "example_fa": "این وام نرخ بهرهٔ پایینی دارد.",
+      "ambiguous": false,
+      "require_context": [
+        "loan",
+        "borrow",
+        "lender",
+        "rate",
+        "percentage",
+        "savings"
+      ],
+      "sense_ids": [
+        "interest.n.04"
+      ],
+      "exclude_patterns": [
+        "\\binterest\\s+in\\b"
+      ]
+    },
+    "interest.curiosity": {
+      "item": "interest",
+      "pos": "noun",
+      "definition": "a wish to learn more about something or spend time on it",
+      "persian": "علاقه؛ تمایل به شناخت یا دنبال‌کردن چیزی",
+      "example": "She has an interest in history.",
+      "example_fa": "او به تاریخ علاقه دارد.",
+      "ambiguous": false,
+      "sense_ids": [
+        "interest.n.01"
+      ],
+      "require_patterns": [
+        "\\binterest\\s+in\\b"
+      ]
+    },
+    "charge.fee": {
+      "item": "charge",
+      "pos": "noun",
+      "definition": "an amount of money you have to pay for something",
+      "persian": "هزینه؛ مبلغ قابل پرداخت برای کالا یا خدمت",
+      "example": "There is a small charge for delivery.",
+      "example_fa": "ارسال هزینهٔ کمی دارد.",
+      "ambiguous": false,
+      "require_context": [
+        "fee",
+        "cost",
+        "price",
+        "delivery",
+        "service",
+        "hotel",
+        "payment",
+        "pound",
+        "dollar"
+      ],
+      "sense_ids": [
+        "charge.n.03"
+      ]
+    },
+    "charge.payment": {
+      "item": "charge",
+      "pos": "verb",
+      "definition": "to ask someone to pay a particular amount",
+      "persian": "هزینه گرفتن؛ مطالبهٔ مبلغ مشخص",
+      "example": "They charge ten dollars for delivery.",
+      "example_fa": "آن‌ها برای ارسال ده دلار می‌گیرند.",
+      "ambiguous": false,
+      "require_context": [
+        "fee",
+        "cost",
+        "price",
+        "delivery",
+        "service",
+        "payment",
+        "pound",
+        "dollar"
+      ],
+      "sense_ids": [
+        "charge.v.03",
+        "charge.v.22"
+      ]
+    },
+    "charge.battery": {
+      "item": "charge",
+      "pos": "verb",
+      "definition": "to put electrical energy into a battery",
+      "persian": "شارژ کردن باتری؛ ذخیره‌کردن انرژی الکتریکی در آن",
+      "example": "I need to charge my phone battery.",
+      "example_fa": "باید باتری تلفنم را شارژ کنم.",
+      "ambiguous": false,
+      "require_context": [
+        "battery",
+        "phone",
+        "charger"
+      ],
+      "sense_ids": [
+        "charge.v.24"
+      ]
+    },
+    "charge.electricity": {
+      "item": "charge",
+      "pos": "noun",
+      "definition": "an electrical property that can be positive or negative",
+      "persian": "بار الکتریکی؛ ویژگی الکتریکی مثبت یا منفی",
+      "example": "An electron has a negative charge.",
+      "example_fa": "الکترون بار الکتریکی منفی دارد.",
+      "ambiguous": false,
+      "require_context": [
+        "electric",
+        "electrical",
+        "electron",
+        "positive",
+        "negative",
+        "electricity"
+      ],
+      "sense_ids": [
+        "charge.n.04"
+      ]
+    },
+    "charge.accusation": {
+      "item": "charge",
+      "pos": "noun",
+      "definition": "a formal statement that someone may have committed a crime",
+      "persian": "اتهام؛ نسبت رسمی ارتکاب جرم به کسی",
+      "example": "The police dropped the charge of theft.",
+      "example_fa": "پلیس اتهام سرقت را پس گرفت.",
+      "ambiguous": false,
+      "require_context": [
+        "police",
+        "court",
+        "criminal",
+        "crime",
+        "theft",
+        "accusation"
+      ],
+      "sense_ids": [
+        "charge.n.02",
+        "accusation.n.02"
+      ]
+    },
+    "charge.accuse": {
+      "item": "charge",
+      "pos": "verb",
+      "definition": "to formally accuse someone of a crime",
+      "persian": "متهم کردن رسمی کسی به ارتکاب جرم",
+      "example": "The police charged him with theft.",
+      "example_fa": "پلیس او را به سرقت متهم کرد.",
+      "ambiguous": false,
+      "require_context": [
+        "police",
+        "court",
+        "criminal",
+        "crime",
+        "theft"
+      ],
+      "sense_ids": [
+        "charge.v.06",
+        "charge.v.02"
+      ]
+    },
+    "issue.question": {
+      "item": "issue",
+      "pos": "noun",
+      "definition": "a subject or problem that people need to discuss or deal with",
+      "persian": "موضوع؛ مسئله‌ای که باید بررسی یا حل شود",
+      "example": "We discussed the issue of road safety.",
+      "example_fa": "دربارهٔ مسئلهٔ ایمنی جاده گفت‌وگو کردیم.",
+      "ambiguous": false,
+      "require_context": [
+        "debate",
+        "problem",
+        "question",
+        "discuss",
+        "safety",
+        "urgent",
+        "poverty"
+      ],
+      "sense_ids": [
+        "issue.n.01",
+        "topic.n.02"
+      ]
+    },
+    "issue.publication": {
+      "item": "issue",
+      "pos": "noun",
+      "definition": "one edition of a magazine, newspaper or journal",
+      "persian": "شمارهٔ یک مجله، روزنامه یا نشریه",
+      "example": "I read the latest issue of the magazine.",
+      "example_fa": "تازه‌ترین شمارهٔ مجله را خواندم.",
+      "ambiguous": false,
+      "require_context": [
+        "magazine",
+        "journal",
+        "newspaper",
+        "weekly",
+        "edition"
+      ],
+      "sense_ids": [
+        "issue.n.02"
+      ]
+    },
+    "issue.document": {
+      "item": "issue",
+      "pos": "verb",
+      "definition": "to officially provide a document to someone",
+      "persian": "صادر کردن رسمی سند یا مدرک",
+      "example": "The office will issue a new passport.",
+      "example_fa": "اداره گذرنامهٔ جدیدی صادر خواهد کرد.",
+      "ambiguous": false,
+      "require_context": [
+        "passport",
+        "certificate",
+        "warrant",
+        "document",
+        "receipt"
+      ],
+      "sense_ids": [
+        "issue.v.03",
+        "write_out.v.02"
+      ]
+    },
+    "right.entitlement": {
+      "item": "right",
+      "pos": "noun",
+      "definition": "something a person is entitled to have or do",
+      "persian": "حق؛ چیزی که فرد استحقاق داشتن یا انجام‌دادنش را دارد",
+      "example": "Every child has a right to education.",
+      "example_fa": "هر کودکی حق آموزش دارد.",
+      "ambiguous": false,
+      "require_context": [
+        "law",
+        "human",
+        "vote",
+        "education",
+        "freedom",
+        "legal"
+      ],
+      "sense_ids": [
+        "right.n.01",
+        "right.n.08"
+      ]
+    },
+    "right.correct": {
+      "item": "right",
+      "pos": "adjective",
+      "definition": "correct; without a mistake",
+      "persian": "درست؛ صحیح",
+      "example": "You gave the right answer.",
+      "example_fa": "پاسخ درست را دادی.",
+      "ambiguous": false,
+      "require_context": [
+        "answer",
+        "correct",
+        "wrong",
+        "calculation"
+      ],
+      "sense_ids": [
+        "correct.a.01",
+        "right.a.05"
+      ]
+    },
+    "right.direction": {
+      "item": "right",
+      "pos": "adverb",
+      "definition": "towards the right side rather than the left",
+      "persian": "به سمت راست",
+      "example": "Turn right at the next street.",
+      "example_fa": "در خیابان بعدی به راست بپیچ.",
+      "ambiguous": false,
+      "require_context": [
+        "left",
+        "turn",
+        "street",
+        "road",
+        "direction"
+      ],
+      "sense_ids": [
+        "right.r.04"
+      ]
+    },
+    "mean.average": {
+      "item": "mean",
+      "pos": "noun",
+      "definition": "an average found by adding the values and dividing by how many there are",
+      "persian": "میانگین حسابی؛ مجموع مقدارها تقسیم بر تعداد آن‌ها",
+      "example": "The mean of two and four is three.",
+      "example_fa": "میانگین دو و چهار، سه است.",
+      "ambiguous": false,
+      "require_context": [
+        "average",
+        "value",
+        "number",
+        "sum",
+        "calculate",
+        "age",
+        "height",
+        "score",
+        "two",
+        "four"
+      ],
+      "sense_ids": [
+        "mean.n.01"
+      ]
+    },
+    "mean.unkind": {
+      "item": "mean",
+      "pos": "adjective",
+      "definition": "unkind or deliberately hurtful",
+      "persian": "بدجنس؛ نامهربان",
+      "example": "It was mean to laugh at her mistake.",
+      "example_fa": "خندیدن به اشتباه او نامهربانانه بود.",
+      "ambiguous": false,
+      "require_context": [
+        "unkind",
+        "cruel",
+        "hurt",
+        "laugh",
+        "rude",
+        "bully"
+      ],
+      "sense_ids": [
+        "hateful.s.01"
+      ]
+    },
+    "mean.meaning": {
+      "item": "mean",
+      "pos": "verb",
+      "definition": "to express or refer to a particular idea",
+      "persian": "معنی دادن؛ منظور داشتن",
+      "example": "What does this word mean?",
+      "example_fa": "این واژه چه معنی می‌دهد؟",
+      "ambiguous": false,
+      "require_context": [
+        "word",
+        "expression",
+        "phrase",
+        "meaning"
+      ],
+      "sense_ids": [
+        "mean.v.01",
+        "mean.v.03"
+      ]
+    },
+    "novel.book": {
+      "item": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "persian": "رمان؛ داستان بلند دربارهٔ شخصیت‌ها و رویدادهای خیالی",
+      "example": "She is reading a novel about a family.",
+      "example_fa": "او رمانی دربارهٔ یک خانواده می‌خواند.",
+      "ambiguous": false,
+      "require_context": [
+        "book",
+        "read",
+        "write",
+        "chapter",
+        "story",
+        "fiction",
+        "romance"
+      ],
+      "sense_ids": [
+        "novel.n.01",
+        "novel.n.02"
+      ]
+    },
+    "novel.new": {
+      "item": "novel",
+      "pos": "adjective",
+      "definition": "new and different from what has been used or seen before",
+      "persian": "نو؛ تازه و متفاوت با آنچه قبلاً دیده یا استفاده شده",
+      "example": "They tried a novel approach to the problem.",
+      "example_fa": "آن‌ها روش تازه‌ای را برای حل مسئله امتحان کردند.",
+      "ambiguous": false,
+      "require_context": [
+        "approach",
+        "method",
+        "idea",
+        "solution",
+        "technique",
+        "treatment",
+        "device"
+      ],
+      "sense_ids": [
+        "fresh.s.03",
+        "novel.s.02"
+      ]
+    },
+    "current.electricity": {
+      "item": "current",
+      "pos": "noun",
+      "definition": "a flow of electric charge through something",
+      "persian": "جریان الکتریکی؛ حرکت بار الکتریکی",
+      "example": "An electric current flows through the wire.",
+      "example_fa": "جریان الکتریکی از سیم می‌گذرد.",
+      "ambiguous": false,
+      "require_context": [
+        "electric",
+        "electrical",
+        "wire",
+        "circuit",
+        "voltage",
+        "ampere",
+        "electricity"
+      ],
+      "sense_ids": [
+        "current.n.01"
+      ]
+    },
+    "current.water": {
+      "item": "current",
+      "pos": "noun",
+      "definition": "a continuing movement of water in one direction",
+      "persian": "جریان آب؛ حرکت پیوستهٔ آب در یک جهت",
+      "example": "The river current was strong.",
+      "example_fa": "جریان رودخانه شدید بود.",
+      "ambiguous": false,
+      "require_context": [
+        "river",
+        "ocean",
+        "water",
+        "sea"
+      ],
+      "sense_ids": [
+        "current.n.02"
+      ]
+    },
+    "current.present": {
+      "item": "current",
+      "pos": "adjective",
+      "definition": "happening or being used at the present time",
+      "persian": "فعلی؛ مربوط به زمان حاضر",
+      "example": "The current policy will change next year.",
+      "example_fa": "سیاست فعلی سال آینده تغییر خواهد کرد.",
+      "ambiguous": false,
+      "require_context": [
+        "policy",
+        "year",
+        "month",
+        "price",
+        "situation",
+        "time",
+        "event",
+        "position"
+      ],
+      "sense_ids": [
+        "current.a.01"
+      ]
+    },
+    "light.weight": {
+      "item": "light",
+      "pos": "adjective",
+      "definition": "not heavy; easy to lift or carry",
+      "persian": "سبک؛ کم‌وزن",
+      "example": "This suitcase is light enough to carry.",
+      "example_fa": "این چمدان آن‌قدر سبک است که می‌شود آن را حمل کرد.",
+      "ambiguous": false,
+      "require_context": [
+        "bag",
+        "suitcase",
+        "load",
+        "weigh",
+        "weight",
+        "luggage",
+        "carry"
+      ],
+      "sense_ids": [
+        "light.a.01"
+      ]
+    },
+    "light.illumination": {
+      "item": "light",
+      "pos": "noun",
+      "definition": "what allows us to see and comes from the sun or a lamp",
+      "persian": "نور؛ چیزی که دیدن را ممکن می‌کند",
+      "example": "Sunlight filled the room with light.",
+      "example_fa": "نور خورشید اتاق را روشن کرد.",
+      "ambiguous": false,
+      "require_context": [
+        "sun",
+        "sunlight",
+        "bright",
+        "photon",
+        "illumination",
+        "window"
+      ],
+      "sense_ids": [
+        "light.n.01"
+      ]
+    },
+    "account.finance": {
+      "item": "account",
+      "pos": "noun",
+      "definition": "an arrangement with a bank for keeping and using money",
+      "persian": "حساب بانکی",
+      "example": "I opened a savings account at the bank.",
+      "example_fa": "در بانک حساب پس‌انداز باز کردم.",
+      "ambiguous": false,
+      "require_context": [
+        "bank",
+        "money",
+        "deposit",
+        "balance",
+        "savings"
+      ],
+      "sense_ids": [
+        "account.n.03"
+      ]
+    },
+    "account.narrative": {
+      "item": "account",
+      "pos": "noun",
+      "definition": "a spoken or written description of something that happened",
+      "persian": "شرح؛ روایت یک رویداد",
+      "example": "She gave an account of the accident.",
+      "example_fa": "او شرحی از حادثه ارائه کرد.",
+      "ambiguous": false,
+      "require_context": [
+        "eyewitness",
+        "accident",
+        "description",
+        "story",
+        "event"
+      ],
+      "sense_ids": [
+        "history.n.02",
+        "report.n.02"
+      ]
+    },
+    "balance.funds": {
+      "item": "balance",
+      "pos": "noun",
+      "definition": "the amount of money remaining in an account",
+      "persian": "ماندهٔ حساب؛ پول باقی‌مانده در حساب",
+      "example": "My account balance is fifty dollars.",
+      "example_fa": "ماندهٔ حسابم پنجاه دلار است.",
+      "ambiguous": false,
+      "require_context": [
+        "account",
+        "bank",
+        "money",
+        "remaining",
+        "dollar"
+      ],
+      "sense_ids": [
+        "balance.n.06"
+      ]
+    },
+    "balance.equilibrium": {
+      "item": "balance",
+      "pos": "noun",
+      "definition": "a steady state in which you do not fall over",
+      "persian": "تعادل؛ حالت پایداری که در آن نمی‌افتی",
+      "example": "She lost her balance on the bicycle.",
+      "example_fa": "او روی دوچرخه تعادلش را از دست داد.",
+      "ambiguous": false,
+      "require_context": [
+        "bicycle",
+        "body",
+        "fall",
+        "stand",
+        "steady",
+        "foot"
+      ],
+      "sense_ids": [
+        "balance.n.01"
+      ]
+    },
+    "capital.city": {
+      "item": "capital",
+      "pos": "noun",
+      "definition": "the city where a country or region has its main government",
+      "persian": "پایتخت؛ شهر محل استقرار دولت اصلی یک کشور یا منطقه",
+      "example": "Paris is the capital of France.",
+      "example_fa": "پاریس پایتخت فرانسه است.",
+      "ambiguous": false,
+      "require_context": [
+        "city",
+        "country",
+        "government",
+        "paris",
+        "london",
+        "france"
+      ],
+      "sense_ids": [
+        "capital.n.03"
+      ]
+    },
+    "capital.wealth": {
+      "item": "capital",
+      "pos": "noun",
+      "definition": "money or property used to start or run a business",
+      "persian": "سرمایه؛ پول یا دارایی مورد استفاده در کسب‌وکار",
+      "example": "The business needs more capital.",
+      "example_fa": "این کسب‌وکار به سرمایهٔ بیشتری نیاز دارد.",
+      "ambiguous": false,
+      "require_context": [
+        "business",
+        "money",
+        "invest",
+        "investor",
+        "company",
+        "fund"
+      ],
+      "sense_ids": [
+        "capital.n.01",
+        "capital.n.02"
+      ]
+    },
+    "capital.letter": {
+      "item": "capital",
+      "pos": "noun",
+      "definition": "a large form of a letter, such as A rather than a",
+      "persian": "حرف بزرگ در نوشتار انگلیسی، مانند A در برابر a",
+      "example": "Write your name with a capital at the start.",
+      "example_fa": "نامت را با حرف بزرگ در ابتدا بنویس.",
+      "ambiguous": false,
+      "require_context": [
+        "letter",
+        "uppercase",
+        "alphabet",
+        "name",
+        "write"
+      ],
+      "sense_ids": [
+        "capital.n.04"
+      ]
+    },
+    "memory.computing": {
+      "item": "memory",
+      "pos": "noun",
+      "definition": "the part of a computer or electronic device that holds data",
+      "persian": "حافظهٔ رایانه یا دستگاه الکترونیکی برای نگهداری داده",
+      "example": "The computer needs more memory.",
+      "example_fa": "رایانه به حافظهٔ بیشتری نیاز دارد.",
+      "ambiguous": false,
+      "require_context": [
+        "computer",
+        "ram",
+        "disk",
+        "storage",
+        "byte",
+        "chip"
+      ],
+      "sense_ids": [
+        "memory.n.04"
+      ]
+    },
+    "memory.recollection": {
+      "item": "memory",
+      "pos": "noun",
+      "definition": "something you remember from the past",
+      "persian": "خاطره؛ چیزی که از گذشته به یاد داری",
+      "example": "I have a happy memory of that trip.",
+      "example_fa": "خاطرهٔ خوشی از آن سفر دارم.",
+      "ambiguous": false,
+      "sense_ids": [
+        "memory.n.01"
+      ],
+      "require_patterns": [
+        "\\bmemor(?:y|ies)\\s+of\\b"
+      ]
+    },
+    "significant.statistics": {
+      "item": "significant",
+      "pos": "adjective",
+      "definition": "meeting the chosen threshold of a statistical test",
+      "persian": "از نظر آماری معنادار؛ این به‌تنهایی اهمیت عملی نتیجه را نشان نمی‌دهد",
+      "example": "The difference was statistically significant.",
+      "example_fa": "این تفاوت از نظر آماری معنادار بود.",
+      "ambiguous": false,
+      "require_context": [
+        "statistical",
+        "statistically",
+        "p-value",
+        "correlated"
+      ],
+      "sense_ids": [
+        "significant.a.03"
+      ]
+    },
+    "liability.legal": {
+      "item": "liability",
+      "pos": "noun",
+      "definition": "legal responsibility for something",
+      "persian": "مسئولیت حقوقی؛ مسئول شناخته‌شدن در برابر قانون",
+      "example": "The contract limits legal liability.",
+      "example_fa": "قرارداد مسئولیت حقوقی را محدود می‌کند.",
+      "ambiguous": false,
+      "require_context": [
+        "legal",
+        "legally",
+        "negligence",
+        "responsibility",
+        "lawsuit"
+      ],
+      "sense_ids": [
+        "liability.n.01"
+      ]
+    },
+    "liability.disadvantage": {
+      "item": "liability",
+      "pos": "noun",
+      "definition": "a person or thing that causes problems or holds you back",
+      "persian": "عامل دردسر یا نقطه‌ضعف؛ چیزی که مانع پیشرفت می‌شود",
+      "example": "His careless mistakes became a liability to the team.",
+      "example_fa": "اشتباه‌های بی‌دقت او برای تیم دردسرساز شد.",
+      "ambiguous": false,
+      "require_context": [
+        "team",
+        "player",
+        "employee",
+        "weakness",
+        "mistake",
+        "person"
+      ],
+      "sense_ids": [
+        "liability.n.03"
+      ]
+    },
+    "revenue.tax": {
+      "item": "revenue",
+      "pos": "noun",
+      "definition": "income a government receives from taxes",
+      "persian": "درآمد مالیاتی دولت",
+      "example": "Tax revenue increased this year.",
+      "example_fa": "درآمد مالیاتی امسال افزایش یافت.",
+      "ambiguous": false,
+      "require_context": [
+        "tax",
+        "taxation"
+      ],
+      "sense_ids": [
+        "tax_income.n.01"
+      ]
+    },
+    "put off.dislike": {
+      "item": "put off",
+      "pos": "verb",
+      "definition": "to make someone dislike something or lose interest in it",
+      "persian": "دل‌زده کردن؛ باعث بی‌میلی یا بیزاری شدن",
+      "example": "The smell put me off the food.",
+      "example_fa": "آن بو مرا از خوردن غذا دل‌زده کرد.",
+      "ambiguous": false,
+      "require_context": [
+        "smell",
+        "taste",
+        "food",
+        "odour",
+        "disgust",
+        "rude"
+      ],
+      "sense_ids": [
+        "turn_off.v.03",
+        "dishearten.v.01"
+      ],
+      "literal_en": "put: place; off: away",
+      "literal_fa": "put: گذاشتن؛ off: دور یا جدا",
+      "usage_note": "در این کاربرد put off به معنی دل‌زده‌کردن است؛ با کاربرد به تعویق انداختن تفاوت دارد."
+    },
+    "give up.handover": {
+      "item": "give up",
+      "pos": "verb",
+      "definition": "to stop keeping or controlling something and hand it over",
+      "persian": "واگذار کردن؛ دست کشیدن از مالکیت یا کنترل چیزی",
+      "example": "He had to give up his passport.",
+      "example_fa": "او مجبور شد گذرنامه‌اش را تحویل بدهد.",
+      "ambiguous": false,
+      "require_context": [
+        "passport",
+        "weapon",
+        "possession",
+        "keys",
+        "seat",
+        "prize"
+      ],
+      "sense_ids": [
+        "release.v.08",
+        "surrender.v.02"
+      ]
+    },
+    "carry out.literal": {
+      "item": "carry out",
+      "pos": "verb",
+      "definition": "to carry something from inside a place to outside it",
+      "persian": "بیرون بردن چیزی با حمل‌کردن آن",
+      "example": "They carried the boxes out of the office.",
+      "example_fa": "آن‌ها جعبه‌ها را از دفتر بیرون بردند.",
+      "ambiguous": false,
+      "require_context": [
+        "box",
+        "furniture",
+        "garbage",
+        "bag"
+      ],
+      "usage_note": "در این جمله carry out معنی واقعیِ بیرون بردن دارد؛ کاربرد اجرای یک برنامه یا کار متفاوت است."
+    },
+    "break the ice.literal": {
+      "item": "break the ice",
+      "pos": "verb",
+      "definition": "to split a layer of frozen water into pieces",
+      "persian": "شکستن لایه‌ای از یخ واقعی",
+      "example": "The boat broke the ice on the lake.",
+      "example_fa": "قایق یخ روی دریاچه را شکست.",
+      "ambiguous": false,
+      "require_context": [
+        "pond",
+        "lake",
+        "frozen",
+        "hammer",
+        "iceberg"
+      ],
+      "literal_en": "to split frozen water into pieces",
+      "literal_fa": "تکه‌تکه کردن آب یخ‌زده",
+      "usage_note": "اینجا یخ واقعی شکسته می‌شود؛ کاربرد اجتماعیِ شروع ارتباط صمیمی متفاوت است."
+    }
+  }
+}
